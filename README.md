@@ -20,6 +20,6 @@ A desktop GUI application built with Python and Tkinter designed to help program
 Requires Python 3.10+ (uses only built-in standard libraries—no external packages needed):
 
 ```bash
-git clone [https://github.com/Mubashir1110/python-typing-trainer.git](https://github.com/Mubashir1110/python-typing-trainer.git)
+git clone [https://github.com/Mubash1rrrrr/python-typing-trainer.git](https://github.com/Mubash1rrrrr/python-typing-trainer.git)
 cd python-typing-trainer
 python main.py
