@@ -1,4 +1,3 @@
-__pycache__/
-*.py[cod]
-scores.json
-.vscode/
+build/
+dist/
+*.spec
