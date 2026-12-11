@@ -23,3 +23,10 @@ Requires Python 3.10+ (uses only built-in standard libraries—no external packa
 git clone [https://github.com/Mubash1rrrrr/python-typing-trainer.git](https://github.com/Mubash1rrrrr/python-typing-trainer.git)
 cd python-typing-trainer
 python main.py
+
+
+
+## Quick Download (Windows — No Python Required)
+1. Go to the **[Latest Release](https://github.com/Mubash1rrrrr/python-typing-trainer/releases/latest)** page.
+2. Download **`TypingTrainer.zip`** under **Assets** and extract it.
+3. Double-click **`TypingTrainer.exe`** to launch the app immediately *(if Windows SmartScreen appears, click **More info → Run anyway**)*.
